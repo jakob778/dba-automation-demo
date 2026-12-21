@@ -14,3 +14,5 @@ Komplettera denna del med instruktioner för dina egna skript och playbooks unde
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
+
+## Log Analysis
