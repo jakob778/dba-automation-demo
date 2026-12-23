@@ -13,6 +13,10 @@ Alla data, loggar och konfigurationsvärden är fiktiva. Ingen databashanterare 
 Komplettera denna del med instruktioner för dina egna skript och playbooks under kursen.
 Kör kommandon från projektets rotkatalog om inget annat anges.
 
+- analyze-log.sh:
+
+läser logs/database.log och filtrerar resultat innehållandes 'ERROR' till reports/errors.txt.
+
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
 
 ## Log Analysis
